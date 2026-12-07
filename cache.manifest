@@ -30,6 +30,7 @@ src/ps4/patches/670.bin #589afd201592ccefab68e460297f625ee8826fdab7a982e32c35506
 src/ps4/patches/700.bin #b2793ae0c589b0746964693a5ab1795ff2516b5fcac6fa2e493814ce677b0cb7
 src/ps4/patches/750.bin #70bb383269face27d5203be7aa83d0d184fd7f94b31f2403328b8cb733cc5b41
 src/ps4/patches/800.bin #aa30be1ce005f10d6fdae3357e07c073bde4e0e1072514d324e1e6f71b660b2c
+src/ps4/arabic.bin
 src/ps4/patches/850.bin #889aeea9e4d4316ca1cbbb49066faac85e90c3b0fc5bbea2126c6eac57ca977c
 src/ps4/patches/900.bin #1645039fd48ec3f9b4fbbbb92daf7df5faf41e6bb8d815b4a8edb27f35fd9ae4
 src/ps4/patches/903.bin #779a980d04afc6dc89ff6b77af058636904b3559734f9efe3c1d46d20dc14a73
